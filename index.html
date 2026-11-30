@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>El camino de nuestros trabajos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+
+
+    <style>
+        #carouselExampleDark {
+            width: 40%;
+            margin: auto;
+        }
+    </style>
+</head>
+
+<body
+    style="background-image: url('img/img/22.png'); background-size: cover; background-position: center; background-attachment: fixed; background-repeat: no-repeat;">
+
+
+    <div class="container g-5">
+        <h1 class="py-md-5 py-sm-1 text-center">Equipo Pitfall</h1>
+
+
+
+        <nav class="navbar sm:navbar-expand bg-1 fg-2">
+            <div class="container-fluid">
+                <!-- <a class="navbar-brand" href="#">Navbar</a>-->
+                <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                    data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+                <dialog class="drawer drawer-end" id="navbarNavAltMarkup" aria-labelledby="navbarNavAltMarkupLabel">
+                    <div class="drawer-header">
+                        <h5 class="drawer-title" id="navbarNavAltMarkupLabel">Menu</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                    </div>
+                    <div class="drawer-body">
+                        <!-- CAMBIO: id="menuPrincipal" y href con el nombre de cada sección -->
+                        <div class="nav nav-pills navbar-nav" id="menuPrincipal" role="tablist">
+                            <button class="nav-link active" id="tab-inicio" data-bs-toggle="tab"
+                                data-bs-target="#inicio" data-bs-dismiss="drawer" type="button" role="tab"
+                                aria-controls="inicio" aria-selected="true">Inicio</button>
+                            <button class="nav-link" id="tab-features" data-bs-toggle="tab" data-bs-target="#features"
+                                data-bs-dismiss="drawer" type="button" role="tab" aria-controls="features"
+                                aria-selected="false">Videojuego</button>
+                            <button class="nav-link" id="tab-pricing" data-bs-toggle="tab" data-bs-target="#pricing"
+                                data-bs-dismiss="drawer" type="button" role="tab" aria-controls="pricing"
+                                aria-selected="false">Aventura gráfica</button>
+                        </div>
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+
+
+        <!--inicio-->
+        <div class="tab-content">
+            <div class="tab-pane show active" id="inicio" role="tabpanel" aria-labelledby="tab-inicio" tabindex="0">
+
+                <div class="row min-vh-100">
+                    <div class="col-1 d-flex flex-column">
+                        <div class="flex-grow-1"
+                            style="background-image: url('img/img/11.png'); background-repeat: repeat-y; background-position: center top; background-size: contain;">
+                        </div>
+                        <img src="img/img/9.png" alt="" class="img-fluid" style="transform: scaleX(-1);">
+                    </div>
+
+                    <div class="col-10 px-5">
+
+                        <!--fila 1 con carrusel y card al costado, abajo esta el boton-->
+                        <div class="row g-4 mt-4">
+
+                            <div class="col-7">
+                                <div id="carouselExampleDark" class="carousel carousel-overlay slide"
+                                    data-bs-theme="dark" style="width: 100%;">
+                                    <div class="carousel-inner">
+                                        <div class="carousel-item active" data-bs-interval="10000">
+                                            <img src="img/img/1.png" class="d-block w-100 rounded-5" alt="..."
+                                                style="height: 530px; object-fit: cover;">
+                                        </div>
+                                        <div class="carousel-item" data-bs-interval="2000">
+                                            <img src="img/img/2.png" class="d-block w-100 rounded-5" alt="..."
+                                                style="height: 530px; object-fit: cover;">
+                                        </div>
+                                        <div class="carousel-item">
+                                            <img src="img/img/3.png" class="d-block w-100 rounded-5" alt="..."
+                                                style="height: 530px; object-fit: cover;">
+                                        </div>
+                                    </div>
+                                    <div class="carousel-overlay-controls">
+                                        <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button"
+                                            data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+                                            <span class="carousel-icon-prev" aria-hidden="true"></span>
+                                            <span class="visually-hidden">Previous</span>
+                                        </button>
+                                        <div class="carousel-indicators">
+                                            <button type="button" data-bs-target="#carouselExampleDark"
+                                                data-bs-slide-to="0" class="active" aria-current="true"
+                                                aria-label="Slide 1"></button>
+                                            <button type="button" data-bs-target="#carouselExampleDark"
+                                                data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                            <button type="button" data-bs-target="#carouselExampleDark"
+                                                data-bs-slide-to="2" aria-label="Slide 3"></button>
+                                        </div>
+                                        <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button"
+                                            data-bs-target="#carouselExampleDark" data-bs-slide="next">
+                                            <span class="carousel-icon-next" aria-hidden="true"></span>
+                                            <span class="visually-hidden">Next</span>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <button type="button" class="btn-solid theme-primary d-block mt-4 mb-4"
+                                    data-bs-toggle="dialog" data-bs-target="#exampleDialog">
+                                    Información sobre los integrantes del equipo
+                                </button>
+
+                                <dialog class="dialog" id="exampleDialog" aria-labelledby="exampleDialogLabel">
+                                    <div class="dialog-header">
+                                        <h1 class="dialog-title" id="exampleDialogLabel">Acerca de nosotros</h1>
+                                        <button type="button" class="btn-close" data-bs-dismiss="dialog"
+                                            aria-label="Close"></button>
+                                    </div>
+                                    <div class="dialog-body">
+                                        <p>Somos Fiorella Brangeri y Santino Carrillo, Este es un trabajo de la materia:
+                                            Programación para medios interactivos orientada a las tecnologías web</p>
+                                    </div>
+                                    <div class="dialog-footer">
+                                        <button type="button" class="btn-solid theme-secondary"
+                                            data-bs-dismiss="dialog">Cerrar</button>
+                                    </div>
+                                </dialog>
+                            </div>
+
+                            <div class="col-5">
+                                <div class="card card-row overflow-hidden" style="max-width: 100%;">
+                                    <div class="card-body">
+                                        <h4 class="card-title">Nuestra temática</h4>
+                                        <p class="card-text">La temática de nuestros trabajos partió del juego llamado
+                                            "Pitfall 1982", tomamos esa información para crear nuestra propia idea de
+                                            una nueva historia con la que pudimos hacer los trabajos de la novela
+                                            grafica y un videojuego.
+                                            <br><br>
+                                            Trabajamos todo esto en p5.js que es una biblioteca gratuita y de código
+                                            abierto escrita en JavaScript, en el programa Processing.
+                                        </p>
+                                        <p class="card-text"><small class="fg-2">Last updated 3 mins ago</small></p>
+                                    </div>
+                                    <img src="img/img/7.png" alt="" style="width: 50%; object-fit: cover;">
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!--fila 2 card y acordeon-->
+                        <div class="row g-4 mt-4">
+
+                            <div class="col-4">
+                                <div class="card" style="max-width: 100%;">
+                                    <div class="card-body">
+                                        <img src="img/img/4.jpg" class="card-img" alt="...">
+                                        <h5 class="mt-2 mb-0">Pitfall 1982</h5>
+                                        <p class="card-text fg-2">es un clásico videojuego de acción y aventuras creado
+                                            por David Crane y lanzado por Activision en septiembre de 1982 para la
+                                            consola Atari 2600.</p>
+                                        <small class="fg-3">Last updated 3 mins ago</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-8">
+                                <div class="accordion theme-primary mb-5">
+                                    <details class="accordion-item" name="accordionVideojuego" open>
+                                        <summary class="accordion-header">
+                                            Cómo se juega
+                                            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg"
+                                                viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="m2 5 6 6 6-6" />
+                                            </svg>
+                                        </summary>
+                                        <div class="accordion-body">
+                                            En el caso de la Aventura Grafica lo unico necesario para poder disfrutar de
+                                            la experiencia que propone es el mouse para realizar las elecciones.
+                                            <br><br>
+                                            Por otro lado el Videojuego es un poco mas complejo, siendo necesario
+                                            utilizar de forma continua el teclado para desplazarse por la pantalla y
+                                            esquivar a los obstaculos y el mouse para eliminar a los enemigos.
+                                        </div>
+                                    </details>
+                                    <details class="accordion-item" name="accordionVideojuego">
+                                        <summary class="accordion-header">
+                                            Videojuego
+                                            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg"
+                                                viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="m2 5 6 6 6-6" />
+                                            </svg>
+                                        </summary>
+                                        <div class="accordion-body">
+                                            Para la realización de nuestro videojuego nos basamos en la "temática" del
+                                            juego original, tuvimos en cuenta que este se basa en esquivar obstáculos y
+                                            avanzar en la pantalla, a partir de esto decidimos mantener la pantalla y
+                                            que el jugador deba esquivar constantemente obstáculos esparcidos por la
+                                            pantalla.
+                                        </div>
+                                    </details>
+                                    <details class="accordion-item" name="accordionVideojuego">
+                                        <summary class="accordion-header">
+                                            Novela grafica
+                                            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg"
+                                                viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="m2 5 6 6 6-6" />
+                                            </svg>
+                                        </summary>
+                                        <div class="accordion-body">
+                                            Para realizar la creación de la novela grafica buscamos mantener el
+                                            pixel-art del juego original y expandir sus escenarios a partir de la
+                                            jungla, integrando una cueva y un rio que mantienen cada uno sus obstáculos
+                                            particulares.
+                                        </div>
+                                    </details>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-1 d-flex flex-column">
+                        <div class="flex-grow-1"
+                            style="background-image: url('img/img/11.png'); background-repeat: repeat-y; background-position: center top; background-size: contain;">
+                        </div>
+                        <img src="img/img/9.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+
+            </div>
+            <!--pestaña del videojuego-->
+            <div class="tab-pane" id="features" role="tabpanel" aria-labelledby="tab-features" tabindex="0">
+
+                <div class="row min-vh-100">
+
+                    <!--liana izq-->
+                    <div class="col-1 d-flex flex-column">
+                        <div class="flex-grow-1"
+                            style="background-image: url('img/img/11.png'); background-repeat: repeat-y; background-position: center top; background-size: contain;">
+                        </div>
+                        <img src="img/img/9.png" alt="" class="img-fluid" style="transform: scaleX(-1);">
+                    </div>
+
+                    <!--columna con info-->
+                    <div class="col-10 mt-4">
+
+                        <div id="carouselVideojuego" class="carousel carousel-overlay slide mb-4" data-bs-theme="dark">
+                            <div class="carousel-inner">
+                                <div class="carousel-item">
+                                    <video class="d-block w-100 rounded-5" controls preload="metadata">
+                                        <source src="img/img/video1.mp4" type="video/mp4">
+                                    </video>
+                                </div>
+                                <div class="carousel-item">
+                                    <video class="d-block w-100 rounded-5" controls preload="metadata">
+                                        <source src="img/img/video2.mp4" type="video/mp4">
+                                    </video>
+                                </div>
+                            </div>
+                            <div class="carousel-overlay-controls">
+                                <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button"
+                                    data-bs-target="#carouselVideojuego" data-bs-slide="prev">
+                                    <span class="carousel-icon-prev" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Previous</span>
+                                </button>
+                                <div class="carousel-indicators">
+                                    <button type="button" data-bs-target="#carouselVideojuego" data-bs-slide-to="0"
+                                        class="active" aria-current="true" aria-label="Slide 1"></button>
+                                    <button type="button" data-bs-target="#carouselVideojuego" data-bs-slide-to="1"
+                                        aria-label="Slide 2"></button>
+                                </div>
+                                <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button"
+                                    data-bs-target="#carouselVideojuego" data-bs-slide="next">
+                                    <span class="carousel-icon-next" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Next</span>
+                                </button>
+                            </div>
+                        </div>
+
+
+                        <div class="text-center mb-5">
+                            <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog"
+                                data-bs-target="#exampleDialogFullscreen">
+                                Jugar
+                            </button>
+                        </div>
+
+
+                        <div class="accordion theme-primary mb-5">
+                            <details class="accordion-item" name="accordionVideojuego" open>
+                                <summary class="accordion-header">
+                                    Objetivo y dificultades
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
+                                        fill="none" stroke="currentColor" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="m2 5 6 6 6-6" />
+                                    </svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Para poder superar el desafio que propone el videjuego es necesario cumplir un unico
+                                    requisito, eliminar un total de 50 murcielagos antes de que estos te muerdan o antes
+                                    de ser aplastado por las piedras.
+                                    <br><br>
+                                    Ambos son generados de forma continua, dependiendo de la muerte/aparicion del otro
+                                    para poder generarse, por lo que su aparicion depende estrechamente del otro.
+                                </div>
+                            </details>
+                            <details class="accordion-item" name="accordionVideojuego">
+                                <summary class="accordion-header">
+                                    Desarrollo del videjuego
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
+                                        fill="none" stroke="currentColor" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="m2 5 6 6 6-6" />
+                                    </svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Para la realizacion del videjuego intentamos plantear un desafio que sea constante
+                                    para el jugador.
+                                    <br><br>
+                                    Este fue desarrollado a partir de la implementacion de clases, gira en torno a un
+                                    ciclo de aparicion que lo obligue a no despegarse de la
+                                    pantalla, sin que sea demasiado complicado ni sencillo.
+                                </div>
+                            </details>
+                            <details class="accordion-item" name="accordionVideojuego">
+                                <summary class="accordion-header">
+                                    Personajes
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
+                                        fill="none" stroke="currentColor" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="m2 5 6 6 6-6" />
+                                    </svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    En cuanto al personaje que aparecen en este, mantuvimos la apariencia base del
+                                    protagonista mostrada en el videjuego de 1982.
+                                    <br><br>
+                                    Buscamos agregar enemigos relacionados a la tematica, si bien en el videojuego
+                                    original no aparecen murcielagos sino otros enemigos, en la aventura grafica uno de
+                                    los
+                                    caminos lleva a una cueva, por lo que decidimos implementar a los murcielagos como
+                                    enemigo principal, junto a las piedras que son mas cercanas al original.
+                                </div>
+                            </details>
+                        </div>
+
+                        <div class="text-center mb-4">
+                            <img src="img/img/8.png" class="img-fluid" alt="Pitfall: The Lost Expedition">
+                        </div>
+
+                    </div>
+
+                    <!--liana derecha-->
+                    <div class="col-1 d-flex flex-column">
+                        <div class="flex-grow-1"
+                            style="background-image: url('img/img/11.png'); background-repeat: repeat-y; background-position: center top; background-size: contain;">
+                        </div>
+                        <img src="img/img/9.png" alt="" class="img-fluid">
+                    </div>
+
+                </div>
+
+                <!--el dialogo para el videojuego-->
+                <dialog class="dialog dialog-fullscreen" id="exampleDialogFullscreen"
+                    aria-labelledby="exampleDialogFullscreenLabel">
+                    <div class="dialog-header">
+                        <h1 class="dialog-title" id="exampleDialogFullscreenLabel">Videojuego</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+                    </div>
+                    <div class="dialog-body d-flex justify-content-center align-items-center">
+                        <iframe src="TP_final1/index.html" style="border: 0;" width="800" height="406"></iframe>
+                    </div>
+                    <div class="dialog-footer">
+                        <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Cerrar</button>
+                    </div>
+                </dialog>
+            </div>
+            <!--aventura grafica-->
+            <div class="tab-pane" id="pricing" role="tabpanel" aria-labelledby="tab-pricing" tabindex="0">
+
+                <div class="row min-vh-100">
+
+                    <!--liana izq-->
+                    <div class="col-1 d-flex flex-column">
+                        <div class="flex-grow-1"
+                            style="background-image: url('img/img/11.png'); background-repeat: repeat-y; background-position: center top; background-size: contain;">
+                        </div>
+                        <img src="img/img/9.png" alt="" class="img-fluid" style="transform: scaleX(-1);">
+                    </div>
+
+                    <!--columna principal con info-->
+                    <div class="col-10 px-5 mt-4">
+
+                        <div class="row g-4">
+
+                            <!--columna de la izq, tiene el carrusel y dos cards abajo-->
+                            <div class="col-8">
+
+                                <div id="carouselPeek" class="carousel carousel-overlay slide mb-5" data-bs-theme="dark"
+                                    style="margin-bottom: 8rem !important;">
+
+                                    <div class="carousel-inner">
+                                        <div class="carousel-item active">
+                                            <img src="img/img/23.jpeg" class="d-block w-100 rounded-5"
+                                                style="height: 360px; object-fit: cover;" alt="Imagen 22">
+                                        </div>
+                                        <div class="carousel-item">
+                                            <img src="img/img/12.png" class="d-block w-100 rounded-5"
+                                                style="height: 360px; object-fit: cover;" alt="Imagen 12">
+                                        </div>
+                                        <div class="carousel-item">
+                                            <img src="img/img/18.png" class="d-block w-100 rounded-5"
+                                                style="height: 360px; object-fit: cover;" alt="Imagen 18">
+                                        </div>
+                                    </div>
+
+                                    <div class="carousel-overlay-controls">
+                                        <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button"
+                                            data-bs-target="#carouselPeek" data-bs-slide="prev">
+                                            <span class="carousel-icon-prev" aria-hidden="true"></span>
+                                            <span class="visually-hidden">Previous</span>
+                                        </button>
+                                        <div class="carousel-indicators">
+                                            <button type="button" data-bs-target="#carouselPeek" data-bs-slide-to="0"
+                                                class="active" aria-current="true" aria-label="Slide 1"></button>
+                                            <button type="button" data-bs-target="#carouselPeek" data-bs-slide-to="1"
+                                                aria-label="Slide 2"></button>
+                                            <button type="button" data-bs-target="#carouselPeek" data-bs-slide-to="2"
+                                                aria-label="Slide 3"></button>
+                                        </div>
+                                        <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button"
+                                            data-bs-target="#carouselPeek" data-bs-slide="next">
+                                            <span class="carousel-icon-next" aria-hidden="true"></span>
+                                            <span class="visually-hidden">Next</span>
+                                        </button>
+                                    </div>
+
+                                </div>
+
+                                <div class="row g-4">
+
+                                    <!--tiene las img 19, 20 y 21-->
+                                    <div class="col-6">
+                                        <div class="card">
+                                            <div class="card-body">
+
+                                                <div id="carouselAventura1" class="carousel carousel-overlay slide"
+                                                    data-bs-theme="dark">
+
+                                                    <div class="carousel-inner">
+                                                        <div class="carousel-item active">
+                                                            <img src="img/img/19.png" class="d-block w-100 rounded-5"
+                                                                style="height: 360px; object-fit: cover;"
+                                                                alt="Imagen 19">
+                                                        </div>
+                                                        <div class="carousel-item">
+                                                            <img src="img/img/20.jpeg" class="d-block w-100 rounded-5"
+                                                                style="height: 360px; object-fit: cover;"
+                                                                alt="Imagen 20">
+                                                        </div>
+                                                        <div class="carousel-item">
+                                                            <img src="img/img/21.png" class="d-block w-100 rounded-5"
+                                                                style="height: 360px; object-fit: cover;"
+                                                                alt="Imagen 21">
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="carousel-overlay-controls">
+                                                        <button class="btn-icon btn-sm btn-subtle theme-secondary"
+                                                            type="button" data-bs-target="#carouselAventura1"
+                                                            data-bs-slide="prev">
+                                                            <span class="carousel-icon-prev" aria-hidden="true"></span>
+                                                            <span class="visually-hidden">Previous</span>
+                                                        </button>
+                                                        <div class="carousel-indicators">
+                                                            <button type="button" data-bs-target="#carouselAventura1"
+                                                                data-bs-slide-to="0" class="active" aria-current="true"
+                                                                aria-label="Slide 1"></button>
+                                                            <button type="button" data-bs-target="#carouselAventura1"
+                                                                data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                                            <button type="button" data-bs-target="#carouselAventura1"
+                                                                data-bs-slide-to="2" aria-label="Slide 3"></button>
+                                                        </div>
+                                                        <button class="btn-icon btn-sm btn-subtle theme-secondary"
+                                                            type="button" data-bs-target="#carouselAventura1"
+                                                            data-bs-slide="next">
+                                                            <span class="carousel-icon-next" aria-hidden="true"></span>
+                                                            <span class="visually-hidden">Next</span>
+                                                        </button>
+                                                    </div>
+
+                                                </div>
+                                                <h5 class="mt-3 mb-0">Decisiones</h5>
+                                                <p class="card-text fg-2">Este es un apartado fundamental en la aventura
+                                                    grafica
+                                                    debdido a que es lo que determina la forman en la cual el jugador
+                                                    puede
+                                                    intervenir en el flujo de la historia.
+                                                    <br><br>
+                                                    Algunas de las decisiones pueden ser escoger directamente cual de
+                                                    las 3
+                                                    rutas tomar o cual de los caminos dentro de estas pueden ser los
+                                                    mejores
+                                                    para la supervivencia del personaje.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!--tiene las img 16, 13 y 17 -->
+                                    <div class="col-6">
+                                        <div class="card">
+                                            <div class="card-body">
+
+                                                <div id="carouselAventura2" class="carousel carousel-overlay slide"
+                                                    data-bs-theme="dark">
+
+                                                    <div class="carousel-inner">
+                                                        <div class="carousel-item active">
+                                                            <img src="img/img/16.jpeg" class="d-block w-100 rounded-5"
+                                                                style="height: 360px; object-fit: cover;"
+                                                                alt="Imagen 16">
+                                                        </div>
+                                                        <div class="carousel-item">
+                                                            <img src="img/img/13.jpeg" class="d-block w-100 rounded-5"
+                                                                style="height: 360px; object-fit: cover;"
+                                                                alt="Imagen 13">
+                                                        </div>
+                                                        <div class="carousel-item">
+                                                            <img src="img/img/17.jpeg" class="d-block w-100 rounded-5"
+                                                                style="height: 360px; object-fit: cover;"
+                                                                alt="Imagen 17">
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="carousel-overlay-controls">
+                                                        <button class="btn-icon btn-sm btn-subtle theme-secondary"
+                                                            type="button" data-bs-target="#carouselAventura2"
+                                                            data-bs-slide="prev">
+                                                            <span class="carousel-icon-prev" aria-hidden="true"></span>
+                                                            <span class="visually-hidden">Previous</span>
+                                                        </button>
+                                                        <div class="carousel-indicators">
+                                                            <button type="button" data-bs-target="#carouselAventura2"
+                                                                data-bs-slide-to="0" class="active" aria-current="true"
+                                                                aria-label="Slide 1"></button>
+                                                            <button type="button" data-bs-target="#carouselAventura2"
+                                                                data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                                            <button type="button" data-bs-target="#carouselAventura2"
+                                                                data-bs-slide-to="2" aria-label="Slide 3"></button>
+                                                        </div>
+                                                        <button class="btn-icon btn-sm btn-subtle theme-secondary"
+                                                            type="button" data-bs-target="#carouselAventura2"
+                                                            data-bs-slide="next">
+                                                            <span class="carousel-icon-next" aria-hidden="true"></span>
+                                                            <span class="visually-hidden">Next</span>
+                                                        </button>
+                                                    </div>
+
+                                                </div>
+                                                <h5 class="mt-3 mb-0">Finales</h5>
+                                                <p class="card-text fg-2">A partir de las decisiones que el jugador tome
+                                                    a lo
+                                                    largo de la aventura se determinan los posibles finales que puede
+                                                    alcanzar
+                                                    pudiendo perder, ganar o alcanzar un final cuyo gusto es ambiguo.
+                                                    <br><br>
+                                                    Si bien las deciciones afectan el final alcanzado, a partir de la
+                                                    decicion del camino tomado, estos son ampliamente recortados.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!--columna derecha con card, boton jugar y otra card abajo-->
+                            <div class="col-4">
+
+                                <div class="card">
+                                    <div class="card-body">
+                                        <img src="img/img/15.png" class="card-img" alt="Imagen 15">
+                                        <h5 class="mt-2 mb-0">Produccion</h5>
+                                        <p class="card-text fg-2">Para la eleccion de escensarios en la aventura grafica
+                                            nos basamos directamente en la tematica planteada en el juego original.
+                                            <br><br> A partir de que le juego transcurre en una jungla, decidimos que la
+                                            mision del jugador seria encontrar un tesoro perdido, viajando a traves de
+                                            la jungla, el rio o la cueva.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="text-center my-4">
+                                    <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog"
+                                        data-bs-target="#dialogAventura">
+                                        Jugar
+                                    </button>
+                                </div>
+
+                                <div class="card">
+                                    <div class="card-body">
+                                        <img src="img/img/24.png" class="card-img" alt="Imagen de la aventura gráfica">
+                                        <h5 class="mt-2 mb-0">Diagrama de flujo</h5>
+                                        <p class="card-text fg-2">Para realizar la aventura grafica tuvimos que crear un
+                                            diagrama especificando cada dialogo, y decisión, esto nos simplifico mucho a
+                                            la hora de ubicar cada cosa en una pantalla, también nos ayudo a crear un
+                                            flujo para determinar el desplazamiento del usuario a través de los
+                                            escenarios.
+                                            Realizarlo nos ayudo a determinar los escenarios, toma de decisiones y
+                                            posibles finales a alcanzar.</p>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!--liana derecha-->
+                    <div class="col-1 d-flex flex-column">
+                        <div class="flex-grow-1"
+                            style="background-image: url('img/img/11.png'); background-repeat: repeat-y; background-position: center top; background-size: contain;">
+                        </div>
+                        <img src="img/img/9.png" alt="" class="img-fluid">
+                    </div>
+
+                </div>
+
+                <!--lo del boton jugar-->
+                <dialog class="dialog dialog-fullscreen" id="dialogAventura" aria-labelledby="dialogAventuraLabel">
+
+                    <div class="dialog-header">
+                        <h1 class="dialog-title" id="dialogAventuraLabel">Aventura gráfica</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+                    </div>
+
+                    <div class="dialog-body d-flex justify-content-center align-items-center">
+                        <iframe src="tp_final/index.html" style="border: 0;" width="1000" height="500"></iframe>
+                    </div>
+
+                    <div class="dialog-footer">
+                        <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Cerrar</button>
+                    </div>
+
+                </dialog>
+
+            </div>
+
+
+
+        </div>
+    </div>
+
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>
